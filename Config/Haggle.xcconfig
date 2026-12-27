@@ -1,0 +1,20 @@
+// The three things that are yours. Everything else follows from them.
+
+// 1. An id nobody else uses, such as com.yourname.haggle. Apple ties it to your account.
+HAGGLE_ID = com.example.haggle
+
+// 2. Your team: ten letters and digits, from developer.apple.com/account under Membership details.
+//    Leave it empty to pick the team in Xcode instead, once for each of the four targets.
+DEVELOPMENT_TEAM =
+
+// 3. Where Sol's server is. Two slashes start a comment here, so write https:/$()/sol.example.com
+//    Empty: builds run from Xcode use made-up replies, and release builds say Sol is out of reach.
+SOL_URL =
+
+HAGGLE_GROUP = group.$(HAGGLE_ID)
+CODE_SIGN_STYLE = Automatic
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
+IPHONEOS_DEPLOYMENT_TARGET = 26.5
+TARGETED_DEVICE_FAMILY = 1
+SWIFT_VERSION = 5.0
